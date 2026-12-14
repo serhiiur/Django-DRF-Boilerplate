@@ -26,7 +26,7 @@ Production-ready Django + Django REST Framework boilerplate focused on fast API 
 ## Requirements
 
 - Python: *>=3.12,<3.13*
-- Package/dependency manager: *uv*
+- Package/dependency manager: [uv](https://docs.astral.sh/uv/)
 - Container runtime (optional): Docker + Docker Compose (1.28.0+)
 
 
@@ -113,12 +113,18 @@ At this point you can run the application locally or using Docker Compose.
 
 
 ## Running
-For running the application locally, you need to apply the database migrations, run the script to create a superuser, and then start the development server. For example:
+For running the application locally, you need to:
+1. apply the database migrations;
+2. run the script to create a superuser;
+3. tart the development server. For example:
 
 ```bash
-uv run src/manage.py migrate
-uv run src/manage.py createsu
-uv run src/manage.py runserver
+# shortcut for local development
+alias dj="uv run src/manage.py"
+
+dj migrate
+dj createsu
+dj runserver
 ```
 
 **Note**: [createsu](src/core/management/commands/createsu.py) is a custom management command that creates a superuser with the credentials specified in the environment variables (`DJANGO_ADMIN_USERNAME`, `DJANGO_ADMIN_EMAIL`, `DJANGO_ADMIN_PASSWORD`). If the password variable is not set, it will generate a random password and print it in the console.
