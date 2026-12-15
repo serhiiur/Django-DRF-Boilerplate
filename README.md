@@ -18,6 +18,7 @@ Production-ready Django + Django REST Framework boilerplate focused on fast API 
 - Integration with [Python-Json-Logger](https://github.com/madzak/python-json-logger) for structured logging in JSON format
 - Integration with [Pytest-Django](https://github.com/pytest-dev/pytest-django) for testing the application
 - Integration with [Faker](https://github.com/joke2k/faker) to ensure random data generation for testing
+- Integration with [django-browser-reload](https://github.com/adamchainz/django-browser-reload) to automatically refresh your browser on changes to Python code, templates, or static files
 - Basic CI pipeline using on Github Actions
 - Basic logging configuration with console and file handlers
 - Custom `User` model
